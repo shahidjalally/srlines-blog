@@ -24,3 +24,14 @@ SRLINES publishes WhatsApp automation, Cloud API, CRM, chatbot, and Pakistan bus
 - [WhatsApp CRM Usage Benchmark Pakistan 2026: Pipeline, Segmentation, and Agent Productivity Report](https://blog.srlines.net/whatsapp-crm-usage-benchmark-pakistan-2026/) - CRM usage benchmarks for tags, stages, follow-ups, and agent productivity.
 - [WhatsApp Retention Marketing Report Pakistan 2026: Repeat Purchase, Reactivation, and Loyalty Benchmarks](https://blog.srlines.net/whatsapp-retention-marketing-report-pakistan-2026/) - Retention benchmark framework for repeat purchase, churn prevention, and loyalty journeys.
 - [WhatsApp Data and Attribution Report Pakistan 2026: Campaign Tracking, Revenue Attribution, and KPI Benchmarks](https://blog.srlines.net/whatsapp-data-and-attribution-report-pakistan-2026/) - How teams should attribute WhatsApp campaigns to revenue and operational KPIs.
+
+## WhatsApp workflows and platform guides
+
+- [Appointment, meeting and service reminders](https://blog.srlines.net/posts/whatsapp-appointment-reminders/)
+- [Lead assignment and inbox routing](https://blog.srlines.net/posts/whatsapp-lead-assignment/)
+- [Shipment tracking and delivery updates for logistics](https://blog.srlines.net/posts/41-whatsapp-automation-for-logistics-and-delivery-updates/)
+- [WhatsApp marketing integration comparison](https://blog.srlines.net/posts/whatsapp-marketing-integration-comparison/)
+- [Bitrix24 login, Marketplace and CRM evaluation](https://blog.srlines.net/posts/bitrix24-login-marketplace-review/)
+- [WhatsApp SEO rank alerts](https://blog.srlines.net/posts/whatsapp-seo-rank-alerts/)
+- [WhatsApp automation for relocation services](https://blog.srlines.net/posts/whatsapp-for-relocation-services/)
+- [WhatsApp vs Twitch, Amazon Luna and Google Stadia](https://blog.srlines.net/posts/whatsapp-vs-live-streaming-and-cloud-gaming/)

@@ -1,0 +1,17 @@
+{{- $url := .Permalink -}}
+{{- $home := .Site.Home.Permalink -}}
+{{- $publisher := "https://srlines.net/#organization" -}}
+{{- $website := printf "%s#website" $home -}}
+{{- $webpage := printf "%s#webpage" $url -}}
+{{- $breadcrumb := printf "%s#breadcrumb" $url -}}
+{{- $article := printf "%s#article" $url -}}
+{{- $crumbs := slice
+  (dict "@type" "ListItem" "position" 1 "name" .Site.Title "item" $home)
+  (dict "@type" "ListItem" "position" 2 "name" .Title "item" $url) -}}
+{{- $graph := slice
+  (dict "@type" "Organization" "@id" $publisher "name" "SRLINES" "url" "https://srlines.net/" "logo" "https://srlines.net/logo.png")
+  (dict "@type" "WebSite" "@id" $website "name" .Site.Title "url" $home "publisher" (dict "@id" $publisher))
+  (dict "@type" "BreadcrumbList" "@id" $breadcrumb "itemListElement" $crumbs)
+  (dict "@type" "WebPage" "@id" $webpage "url" $url "name" .Title "description" .Description "inLanguage" .Site.Language.LanguageCode "isPartOf" (dict "@id" $website) "mainEntity" (dict "@id" $article) "breadcrumb" (dict "@id" $breadcrumb))
+  (dict "@type" "Article" "@id" $article "url" $url "headline" .Title "description" .Description "inLanguage" .Site.Language.LanguageCode "mainEntityOfPage" (dict "@id" $webpage) "author" (dict "@id" $publisher) "publisher" (dict "@id" $publisher) "datePublished" (.PublishDate.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02")) -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>

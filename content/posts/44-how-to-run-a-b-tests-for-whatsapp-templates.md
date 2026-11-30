@@ -5,6 +5,8 @@ draft: false
 description: "Actionable guide from SRLINES on how to run a/b tests for whatsapp templates."
 categories: ["WhatsApp Automation", "SaaS Growth"]
 tags: ["whatsapp cloud api", "whatsapp automation", "srlines"]
+lastmod: 2026-11-30
+guide_schema: true
 ---
 
 Businesses adopting WhatsApp automation need practical, implementation-focused guidance. This article explains **how to run a/b tests for whatsapp templates** with clear steps you can apply using SRLINES.
@@ -67,3 +69,9 @@ Most teams see measurable improvements in response speed and conversation throug
 ## Final takeaway
 
 If you want sustainable growth through conversational channels, treat WhatsApp as an operational system—not just a messaging app. With SRLINES, you can deploy faster, stay compliant, and scale quality conversations.
+
+## Creative variants, template approval and version history
+
+Some campaign platforms split eligible contacts between approved template variants. With an API integration, store the group against your contact ID and select the approved template name and language at send time. Keep the sender, schedule, audience rules and measurement window consistent.
+
+Change one element, such as the header image or call to action. Record the variant ID, template name, language, approval status and activation date in an experiment log. Treat a material copy change as a new version and check approval before sending. Compare delivery, meaningful replies, conversions and opt-outs by assigned cohort. Keep the earlier approved version available for rollback.
