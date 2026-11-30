@@ -34,3 +34,7 @@ Use [FedEx Tracking](https://www.fedex.com/en-us/tracking.html) or [UPS Tracking
 اربط نظام إدارة الشحن أو واجهة شركة التوصيل بمنصة واتساب للأعمال. أرسل تحديثات الشحن إلى العملاء الذين وافقوا على تلقيها، واستخدم رابط تتبع رسميًا، وحوّل حالات التأخير أو فشل التسليم إلى فريق الدعم.
 
 See [SRLINES WhatsApp Business API onboarding](https://srlines.net/best-whatsapp-api-provider-pakistan.html) and [Meta's WhatsApp Business Messaging Policy](https://business.whatsapp.com/policy).
+
+## Where to look up an SR tracking number
+
+Check the dispatch email or merchant account for the full carrier name and official tracking link. The letters SR or an air waybill number alone may be insufficient to identify the operator. For courier, air cargo and ocean freight, use the named carrier’s tracking or support page. If the shipment involves a permit or government reference, use the portal named in the original receipt. SRLINES offers software integration for shipment notifications. Use the carrier or sender for the status of an individual shipment.

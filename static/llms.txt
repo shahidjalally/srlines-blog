@@ -35,3 +35,10 @@ SRLINES publishes WhatsApp automation, Cloud API, CRM, chatbot, and Pakistan bus
 - [WhatsApp SEO rank alerts](https://blog.srlines.net/posts/whatsapp-seo-rank-alerts/)
 - [WhatsApp automation for relocation services](https://blog.srlines.net/posts/whatsapp-for-relocation-services/)
 - [WhatsApp vs Twitch, Amazon Luna and Google Stadia](https://blog.srlines.net/posts/whatsapp-vs-live-streaming-and-cloud-gaming/)
+
+## WhatsApp sales and onboarding
+
+- [Create a WhatsApp Business QR code](https://blog.srlines.net/posts/whatsapp-business-qr-code/)
+- [Selling products and event tickets through WhatsApp](https://blog.srlines.net/posts/whatsapp-selling-and-event-tickets/)
+- [WhatsApp CRM for finance and insurance](https://blog.srlines.net/posts/whatsapp-for-finance-and-insurance/)
+- [Connect a WhatsApp Business number and Cloud API access token](https://blog.srlines.net/posts/whatsapp-cloud-api-number-and-access-token/)

@@ -53,3 +53,7 @@ The better platform is the one your team can execute consistently with measurabl
 ## Choose Wati or Twilio for your staffing model
 
 A team that needs an operator inbox and campaign workflows can start with a Wati pilot. A team with developers and an existing CRM can evaluate Twilio as the programmable messaging layer. Test the same opt-in, approved template and reply handoff, then compare the [Wati](https://www.wati.io/) and [Twilio](https://www.twilio.com/en-us/messaging/channels/whatsapp) plan terms, engineering effort and recurring support costs.
+
+## Compare Wati and Twilio for WhatsApp AI agents
+
+An AI agent needs a messaging transport, approved knowledge, CRM access and a handoff. Evaluate Wati for a packaged operator workflow and Twilio for a programmable integration. Compare both with direct Cloud API on who owns routing, retries, logs and the human queue. Pilot one common request and one exception, and compare total support costs.

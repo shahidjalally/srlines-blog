@@ -22,3 +22,7 @@ Use a shared WhatsApp inbox with explicit queue, owner and reply status fields. 
 Send two chats from the same test number, then simulate a shift change, an absent agent, an unknown booking ID and a reminder reply. A supervisor should be able to see who owns each case, how long it has waited, and whether it was resolved. Ask vendors to demonstrate the workflow with the plan you are evaluating and export the assignment history for review.
 
 See [appointment reminders]({{< relref "whatsapp-appointment-reminders.md" >}}) and the [SRLINES wCRM shared inbox](https://srlines.net/products/wcrm.html).
+
+## Route chats by specialist expertise
+
+Match each enquiry to a department and then a skill, such as an insurance renewal, workshop booking or a technical product line. Filter for agents with the needed language, authorization and availability. Keep repeat replies with their current owner when possible and escalate unanswered conversations to the queue supervisor. Test a scenario with no matching specialist so ownership remains visible.

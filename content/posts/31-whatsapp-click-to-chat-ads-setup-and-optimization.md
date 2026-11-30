@@ -5,6 +5,8 @@ draft: false
 description: "Actionable guide from SRLINES on whatsapp click-to-chat ads: setup and optimization."
 categories: ["WhatsApp Automation", "SaaS Growth"]
 tags: ["whatsapp cloud api", "whatsapp automation", "srlines"]
+lastmod: 2026-11-30
+guide_schema: true
 ---
 
 Businesses adopting WhatsApp automation need practical, implementation-focused guidance. This article explains **whatsapp click-to-chat ads: setup and optimization** with clear steps you can apply using SRLINES.
@@ -67,3 +69,7 @@ Most teams see measurable improvements in response speed and conversation throug
 ## Final takeaway
 
 If you want sustainable growth through conversational channels, treat WhatsApp as an operational system—not just a messaging app. With SRLINES, you can deploy faster, stay compliant, and scale quality conversations.
+
+## Create a click-to-WhatsApp ad
+
+Connect the WhatsApp business number you control to your Meta business assets and confirm the people managing the campaign have access. In Ads Manager, create a campaign whose objective supports messaging, choose WhatsApp as the destination, then add your creative and a relevant suggested opener. Available labels depend on the account and campaign objective. Preview on mobile, send a test message and confirm that the inbox shows the correct assignment and source before spending. Track qualified enquiries and bookings alongside the count of opened chats.
