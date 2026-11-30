@@ -167,3 +167,8 @@ Bloggers, journalists, founders, marketers, CRM teams, and agencies can cite thi
 ### How can a business turn this research into action?
 
 Connect WhatsApp data with CRM stages, define one primary KPI, automate repetitive replies, and review campaign quality weekly. SRLINES can help teams implement the operational system behind these benchmarks.
+
+
+## Small retailers and informal credit tracking
+
+A shop can use WhatsApp for order confirmations and payment reminders while keeping balances and payments in its accounting system. For market sizing, separate the number of retailers, WhatsApp adoption among those retailers and spending on business messaging. A sample of shops using WhatsApp does not establish national adoption or a growth rate. Compare the same sample definition across periods and label modeled estimates with their sources and dates.

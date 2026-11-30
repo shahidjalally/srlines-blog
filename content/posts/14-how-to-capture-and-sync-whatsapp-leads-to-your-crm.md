@@ -5,6 +5,8 @@ draft: false
 description: "Actionable guide from SRLINES on how to capture and sync whatsapp leads to your crm."
 categories: ["WhatsApp Automation", "SaaS Growth"]
 tags: ["whatsapp cloud api", "whatsapp automation", "srlines"]
+lastmod: 2026-11-30
+guide_schema: true
 ---
 
 Businesses adopting WhatsApp automation need practical, implementation-focused guidance. This article explains **how to capture and sync whatsapp leads to your crm** with clear steps you can apply using SRLINES.
@@ -67,3 +69,7 @@ Most teams see measurable improvements in response speed and conversation throug
 ## Final takeaway
 
 If you want sustainable growth through conversational channels, treat WhatsApp as an operational system—not just a messaging app. With SRLINES, you can deploy faster, stay compliant, and scale quality conversations.
+
+## Record ad source and sync it to the CRM
+
+Save a supported ad referral identifier from the incoming WhatsApp event where available. Preserve landing-page UTMs from your own consented form or redirect workflow when available. Store first and most recent source separately and deduplicate by platform event ID before creating records. For Facebook Lead Ads, use an approved connector to sync the lead ID and consent fields into your CRM and alert your team by email. Confirm connector availability for PipelineDeals/Pipeline CRM and test the mapping with a sample lead.
